@@ -1,2 +1,2 @@
-# isronniefat
-Just a brief reminder
+# isronniefat.com
+Just a brief reminder in case anyone forgets.
